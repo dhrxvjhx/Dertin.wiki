@@ -28,3 +28,9 @@ Typing your query and pressing enter will do a Google search for the query.
    > Click on Gmail Button to land in your inbox
 
    > Type your search query to Search through your mails
+
+### App Drawer
+1. Instagram
+2. Facebook
+3. Pinterest 
+4. LinkedIn 

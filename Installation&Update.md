@@ -1,6 +1,9 @@
 ## Setting up
 
-Depending upon your web browser, the set up wil be slightly different. But it should be pretty much the same:
+Depending upon your web browser, the set up will be slightly different. But it should be pretty much the same:
+#### Edge Browser Installation
+
+If you are using [Microsoft edge](https://www.microsoft.com/en-us/edge) you can click here to install (Updates automatically)
 
 #### A. (Recommended)
 
@@ -19,4 +22,4 @@ Depending upon your web browser, the set up wil be slightly different. But it sh
 
 ## Update
 
-[If you are using method A](https://github.com/dhrxvjhx/Dertin#a-recommended) then no need to update the extension it will update automatically but if you are using [Method B](https://github.com/dhrxvjhx/Dertin#b) you can click on Check for Updates on New Tab Page and follow steps of installation again
+[If you are using method A](https://github.com/dhrxvjhx/Dertin/wiki/Installation&Update#a-recommended) then no need to update the extension it will update automatically while if using [Method B](https://github.com/dhrxvjhx/Dertin/wiki/Installation&Update#b) you can click on Check for Updates on New Tab Page and follow steps of installation again

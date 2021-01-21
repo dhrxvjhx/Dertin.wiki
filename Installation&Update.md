@@ -1,11 +1,14 @@
 ## Setting up
 
 Depending upon your web browser, the set up will be slightly different. But it should be pretty much the same:
-#### Edge Browser Installation
 
-If you are using [Microsoft edge](https://www.microsoft.com/en-us/edge) you can click here to install (Updates automatically)
+<p align='center'>
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/dertin/">
+    <img src="https://i.imgur.com/kMH6r1a.png" alt="Firefox add-ons"></a>
+  <a href="https://microsoftedge.microsoft.com/addons/detail/dertin/ebmeekkcolklpifhadddodpdmdocipof">
+    <img src="https://i.imgur.com/n49Wiu2.png" alt="Microsoft Store"></a>
+</p>
 
-[![](https://img.shields.io/badge/Download%20For%20Edge-0078d7?style=for-the-badge&logo=microsoft%20edge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/dertin/ebmeekkcolklpifhadddodpdmdocipof)
 
 For other browsers follow any one from below:
 
@@ -26,4 +29,4 @@ For other browsers follow any one from below:
 
 ## Update
 
-[If you are using method A](https://github.com/dhrxvjhx/Dertin/wiki/Installation&Update#a-recommended) then no need to update the extension it will update automatically while if using [Method B](https://github.com/dhrxvjhx/Dertin/wiki/Installation&Update#b) you can click on Check for Updates on New Tab Page and follow steps of installation again
+If you are using [method A](https://github.com/dhrxvjhx/Dertin/wiki/Installation&Update#a-recommended) or installed from one of the webstores then no need to update the extension, it will update automatically while if using [Method B](https://github.com/dhrxvjhx/Dertin/wiki/Installation&Update#b) you can click on Check for Updates on New Tab Page and follow steps of installation again
